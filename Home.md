@@ -1,5 +1,5 @@
-Welcome to the AdminReseau wiki!
-**Introduction**
+Welcome to the AdminReseau wiki!<br>
+**Introduction**<br>
 Il nous est demandé dans le cadre du cours d'Administration Systèmes et Réseaux de réaliser une infrastructure réseau fonctionnelle qui puisse supporter plusieurs sites web pour un client, "Woodytoys". Nous devons pour la mission numéro 1 déployer un ou plusieurs serveurs web permettant de mettre en ligne un site "accueil", un site intranet, ainsi qu'un site relié à une base de données afin de faciliter le passage de commande pour le client. Nous devons aussi déployer un serveur DNS faisant la traduction des noms des machines hébergeant les sites web en un nom plus facile d'accès. Nous disposons pour se faire d'un nom de domaine fourni par notre professeur. Nous utilisons le systèmes de virtualisation par container de Docker pour une simulation proche de la réalité.
 
 **Mise en place**
