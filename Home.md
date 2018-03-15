@@ -1,0 +1,9 @@
+Welcome to the AdminReseau wiki!
+**Introduction**
+Il nous est demandé dans le cadre du cours d'Administration Systèmes et Réseaux de réaliser une infrastructure réseau fonctionnelle qui puisse supporter plusieurs sites web pour un client, "Woodytoys". Nous devons pour la mission numéro 1 déployer un ou plusieurs serveurs web permettant de mettre en ligne un site "accueil", un site intranet, ainsi qu'un site relié à une base de données afin de faciliter le passage de commande pour le client. Nous devons aussi déployer un serveur DNS faisant la traduction des noms des machines hébergeant les sites web en un nom plus facile d'accès. Nous disposons pour se faire d'un nom de domaine fourni par notre professeur. Nous utilisons le systèmes de virtualisation par container de Docker pour une simulation proche de la réalité.
+
+**Mise en place**
+Nous avons décidé d'utiliser un serveur web Apache et un serveur DNS Bind. Nous avons déployé pour le moment trois container Apache fonctionnant avec PHP, hébergeant chacun un des sites demandé par le client. Pour ce qui est du DNS, nous n'avons pas encore renseigné les informations nécessaires au fichier de la zone parente de notre domaine. Nous avons distingué les sites web se trouvant sur la même machine mais sur des containers différents via des numéros de ports différents.
+
+**Problèmes éventuels**
+Nous avons eu pas mal de difficultés concernant la mise en place de PHP. En effet, nous utilisions à la base un serveur web NGINX sur lequel nous avons passé pas mal de temps en vain. Nous n'arrivions pas à afficher une simple page écrite en PHP car NGINX interprétait très mal le PHP demandé. C'est pour cela que nous avons tourné notre choix vers une image Apache à paramétrer nous mêmes. Apache nous a vite convaincu par rapport aux besoins qu'on avait. Nous n'arrivons pas encore à effectuer du DNS, même ci le serveur prévu à cet effet est déployé.
