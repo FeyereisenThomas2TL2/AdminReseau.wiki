@@ -11,3 +11,6 @@ Nous avons désormais réussi à configurer et faire fonctionner le serveur web 
    Nous avons eu pas mal de difficultés concernant la mise en place de PHP. En effet, nous utilisions à la base un serveur web NGINX sur lequel nous avons passé pas mal de temps en vain. Nous n'arrivions pas à afficher une simple page écrite en PHP car NGINX interprétait très mal le PHP demandé. C'est pour cela que nous avons tourné notre choix vers une image Apache à paramétrer nous mêmes. Apache nous a vite convaincu par rapport aux besoins qu'on avait. Nous n'arrivons pas encore à effectuer du DNS, même ci le serveur prévu à cet effet est déployé.<br>
 Mise à jour de la phase : <br>
 Pour ce qui est du DNS, nous avons jusqu'à présent essayé de faire fonctionner nos sites grâce à la redirection par ports mais sans succès. Nous avons donc décidé de passer à du Virtual Hosting qui serait, on espère plus approprié pour nos besoins. Nous sommes donc toujours à la tâche de faire fonctionner le serveur DNS sur notre VPS. Dû à ce mauvais fonctionnement dans le DNS, nous avons perdu du temps et nous n'avons pas encore commencé à implémenter le serveur mail demandé car nous avons besoin que le serveur DNS soit fonctionnel avant de pouvoir proposer un serveur mail.
+
+**Schema reseau logique**<br>
+![Schema reseau logique](https://imgur.com/a/60NChDD)
