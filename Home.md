@@ -1,16 +1,14 @@
-Welcome to the AdminReseau wiki!<br><br>
-**Introduction**<br>
+# Welcome to the AdminReseau wiki!<br><br>
+## **Introduction**<br>
    Il nous est demandé dans le cadre du cours d'Administration Systèmes et Réseaux de réaliser une infrastructure réseau fonctionnelle qui puisse supporter plusieurs sites web pour un client, "Woodytoys". Nous devons pour la mission numéro 1 déployer un ou plusieurs serveurs web permettant de mettre en ligne un site "accueil", un site intranet, ainsi qu'un site relié à une base de données afin de faciliter le passage de commande pour le client. Nous devons aussi déployer un serveur DNS faisant la traduction des noms des machines hébergeant les sites web en un nom plus facile d'accès. Nous disposons pour se faire d'un nom de domaine fourni par notre professeur. Nous utilisons le systèmes de virtualisation par container de Docker pour une simulation proche de la réalité.
 
-**Mise en place**<br>
+## **Mise en place**<br>
    Nous avons décidé d'utiliser un serveur web Apache et un serveur DNS Bind. Nous avons déployé pour le moment trois container Apache fonctionnant avec PHP, hébergeant chacun un des sites demandé par le client. Pour ce qui est du DNS, nous n'avons pas encore renseigné les informations nécessaires au fichier de la zone parente de notre domaine. Nous avons distingué les sites web se trouvant sur la même machine mais sur des containers différents via des numéros de ports différents.<br>
 Mise à jour de phase : <br>
 Nous avons désormais réussi à configurer et faire fonctionner le serveur web Apache, ainsi que nos pages web de test. Nos VPS sont désormais sécurisés tous grâce à l'authentification par clé. Nous avons désactivé la connexion avec mot de passe. La fonction Fail2Ban est installée et fonctionnelle, ce qui rend notre machine de travail encore plus sécurisée.
 
-**Problèmes éventuels**<br>
+## **Problèmes éventuels**<br>
    Nous avons eu pas mal de difficultés concernant la mise en place de PHP. En effet, nous utilisions à la base un serveur web NGINX sur lequel nous avons passé pas mal de temps en vain. Nous n'arrivions pas à afficher une simple page écrite en PHP car NGINX interprétait très mal le PHP demandé. C'est pour cela que nous avons tourné notre choix vers une image Apache à paramétrer nous mêmes. Apache nous a vite convaincu par rapport aux besoins qu'on avait. Nous n'arrivons pas encore à effectuer du DNS, même ci le serveur prévu à cet effet est déployé.<br>
 Mise à jour de la phase : <br>
 Pour ce qui est du DNS, nous avons jusqu'à présent essayé de faire fonctionner nos sites grâce à la redirection par ports mais sans succès. Nous avons donc décidé de passer à du Virtual Hosting qui serait, on espère plus approprié pour nos besoins. Nous sommes donc toujours à la tâche de faire fonctionner le serveur DNS sur notre VPS. Dû à ce mauvais fonctionnement dans le DNS, nous avons perdu du temps et nous n'avons pas encore commencé à implémenter le serveur mail demandé car nous avons besoin que le serveur DNS soit fonctionnel avant de pouvoir proposer un serveur mail.
 
-**Schema reseau logique**<br>
-![Schema reseau logique](https://imgur.com/8kO35ij)
