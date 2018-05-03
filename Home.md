@@ -13,4 +13,4 @@ Mise à jour de la phase : <br>
 Pour ce qui est du DNS, nous avons jusqu'à présent essayé de faire fonctionner nos sites grâce à la redirection par ports mais sans succès. Nous avons donc décidé de passer à du Virtual Hosting qui serait, on espère plus approprié pour nos besoins. Nous sommes donc toujours à la tâche de faire fonctionner le serveur DNS sur notre VPS. Dû à ce mauvais fonctionnement dans le DNS, nous avons perdu du temps et nous n'avons pas encore commencé à implémenter le serveur mail demandé car nous avons besoin que le serveur DNS soit fonctionnel avant de pouvoir proposer un serveur mail.
 
 **Schema reseau logique**<br>
-![Schema reseau logique](https://imgur.com/a/60NChDD)
+![Schema reseau logique](https://imgur.com/8kO35ij)
