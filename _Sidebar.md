@@ -1,5 +1,3 @@
 # [1. Home](https://github.com/FeyereisenThomas2TL2/AdminReseau/wiki)
-# [2. Dns](https://github.com/FeyereisenThomas2TL2/AdminReseau/wiki/dns)
-# [3. Web](https://github.com/FeyereisenThomas2TL2/AdminReseau/wiki/web)
-# [4. DB](https://github.com/FeyereisenThomas2TL2/AdminReseau/wiki/db)
+# [2. Dns](https://github.com/FeyereisenThomas2TL2/AdminReseau/wiki/Mission-1)
 # [5. Mail](https://github.com/FeyereisenThomas2TL2/AdminReseau/wiki/mail)
