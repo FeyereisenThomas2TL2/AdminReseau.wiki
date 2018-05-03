@@ -12,6 +12,6 @@
     </ul>
 <li><a href="https://github.com/FeyereisenThomas2TL2/AdminReseau/wiki/Mission-3">Mission 3</a></li>
     <ul>
-    <li><a href="https://github.com/FeyereisenThomas2TL2/AdminReseau/wiki/Mission-3#voip">Mail</a></li>
+    <li><a href="https://github.com/FeyereisenThomas2TL2/AdminReseau/wiki/Mission-3#voip">VOIP</a></li>
     </ul>
 </ul>
