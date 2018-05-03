@@ -6,7 +6,7 @@
 ## Web
 [Configuration Apache](https://github.com/FeyereisenThomas2TL2/AdminReseau/tree/master/Apache)<br>
 
-## Web
+## DB
 [Configuration DB](https://github.com/FeyereisenThomas2TL2/AdminReseau/tree/master/Database)<br>
 
 
