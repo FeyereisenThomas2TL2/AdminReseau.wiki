@@ -1,4 +1,3 @@
-# Mission 1
 
 ## Difficultés rencontrées
 	
