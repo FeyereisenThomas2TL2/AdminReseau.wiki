@@ -5,5 +5,6 @@
 	Au niveau web nous avons améliorer notre infrastructure par la mise en place d’un seul container Apache au lieu de trois à la base. Nous avons implémenté le Virtual Hosting de nos sites web sur ce container afin de simplifier la réalisation du DNS. Nous avons donc trois sites web hébergé sur notre container Apache. Nous avons donc supprimé les anciens containers qu’on utilisait via le numéro de port.<br>
 
 ## Validation de la solution
+Nous pouvons valider notre solution d’infrastructure réseau pour l’instant. Nous avons effectué des tests des pages web localement à la base avant de les publier sur le serveur et la résolution des noms vers les IP fonctionne (test via les noms de domaines wt12.ephec-ti.be). L’intranet demandé par le client n’est pas totalement fini. En effet, l’accès peut toujours de faire depuis n’importe quel pc, et ce de manière non sécurisée. Nous pensons que la solution que nous proposons et que nous développons est conforme aux exigences du client. Les tests sur les éléments demandés se font sans problèmes.
 ## Mail
 [Configuration Mail](https://github.com/FeyereisenThomas2TL2/AdminReseau/tree/master/MAIL)<br>
