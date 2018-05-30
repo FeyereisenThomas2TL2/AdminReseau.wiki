@@ -18,4 +18,5 @@
     <ul>
     <li><a href="https://github.com/FeyereisenThomas2TL2/AdminReseau/wiki/Configuration-VOIP">VOIP</a></li>
     </ul>
+<li>Installations</li>
 </ul>
